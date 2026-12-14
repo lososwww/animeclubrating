@@ -1,0 +1,2 @@
+# animeclubrating
+Рейтинги аниме клуба
